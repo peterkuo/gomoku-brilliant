@@ -4141,6 +4141,23 @@ function detectLanguage(preferences, language) {
   return matchLanguage(primary) || 'en';
 }
 
+// Short play labels after the base and game-specific locale layers.
+for (const [lang, labels] of Object.entries({
+  "es": {"evalModeOff":"Mejor jugada","evalModePrefer":"!! Preferir brillantes","evalModeActive":"◇ Preparar ataque","evalModeRomantic":"⚠ Arriesgar"},
+  "pt": {"evalModeOff":"Melhor lance","evalModePrefer":"!! Preferir brilhantes","evalModeActive":"◇ Preparar ataque","evalModeRomantic":"⚠ Arriscar"},
+  "fr": {"evalModeOff":"Meilleur coup","evalModePrefer":"!! Coups brillants","evalModeActive":"◇ Préparation","evalModeRomantic":"⚠ Risqué"},
+  "de": {"evalModeOff":"Bester Zug","evalModePrefer":"!! Glanzzüge","evalModeActive":"◇ Vorbereiten","evalModeRomantic":"⚠ Risiko"},
+  "it": {"level3":"3 · Medio","evalModeOff":"Mossa migliore","evalModePrefer":"!! Mosse brillanti","evalModeActive":"◇ Preparazione","evalModeRomantic":"⚠ Rischio"},
+  "ru": {"evalModeOff":"Лучший ход","evalModePrefer":"!! Блестящие ходы","evalModeActive":"◇ Подготовка","evalModeRomantic":"⚠ Риск"},
+  "tr": {"evalModeOff":"En iyi hamle","evalModePrefer":"!! Parlak hamle","evalModeActive":"◇ Hazırlık","evalModeRomantic":"⚠ Riskli"},
+  "ar": {"evalModeOff":"أفضل نقلة","evalModePrefer":"!! تفضيل الإبداع","evalModeActive":"◇ تمهيد هجومي","evalModeRomantic":"⚠ مغامرة"},
+  "hi": {"evalModeOff":"सर्वश्रेष्ठ चाल","evalModePrefer":"!! शानदार चालें","evalModeActive":"◇ तैयारी","evalModeRomantic":"⚠ जोखिम"},
+  "bn": {"evalModeOff":"সেরা চাল","evalModePrefer":"!! চমৎকার চাল","evalModeActive":"◇ প্রস্তুতি","evalModeRomantic":"⚠ ঝুঁকি"},
+  "id": {"evalModeOff":"Terbaik","evalModePrefer":"!! Utamakan brilian","evalModeActive":"◇ Persiapan","evalModeRomantic":"⚠ Berisiko","modeAi":"Lawan komputer"},
+  "vi": {"evalModeOff":"Nước tốt nhất","evalModePrefer":"!! Ưu tiên nước hay","evalModeActive":"◇ Chuẩn bị","evalModeRomantic":"⚠ Mạo hiểm"},
+  "th": {"evalModeOff":"ตาที่ดีที่สุด","evalModePrefer":"!! เน้นตาเด็ด","evalModeActive":"◇ วางแผนรุก","evalModeRomantic":"⚠ เสี่ยง"}
+})) Object.assign(messages[lang], labels);
+
 if (typeof module !== 'undefined' && module.exports) {
   module.exports = { messages, matchLanguage, detectLanguage };
 }
