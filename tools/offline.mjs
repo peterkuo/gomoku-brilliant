@@ -1,6 +1,15 @@
 import { readFileSync, writeFileSync } from 'node:fs';
-import { gzipSync } from 'node:zlib';
+import { gzipSync, gunzipSync } from 'node:zlib';
 import { pathToFileURL } from 'node:url';
+
+// Preserve the shipped gzip header across Node platforms. OS is informational
+// (byte 9); the existing offline bundles use 10. Check every compressed payload.
+function portableGzip(bytes, options) {
+  const packed = gzipSync(bytes, options);
+  packed[9] = 10;
+  if (!gunzipSync(packed).equals(bytes)) throw Error('Offline gzip round trip failed');
+  return packed;
+}
 
 const read = file => readFileSync(file, 'utf8').replaceAll('\r\n', '\n');
 
@@ -27,13 +36,13 @@ export function offlineHTML() {
   if (/<\/script/i.test(workerJs) || /<\/script/i.test(rapfiJs)) {
     throw Error('Unsafe inline script in vendor/rapfi');
   }
-  const wasmGzB64 = gzipSync(readFileSync('vendor/rapfi/rapfi-single-simd128.wasm'), { level: 9 }).toString('base64');
+  const wasmGzB64 = portableGzip(readFileSync('vendor/rapfi/rapfi-single-simd128.wasm'), { level: 9 }).toString('base64');
 
   const dataBuf = Buffer.from(readFileSync('vendor/rapfi/rapfi.data'));
   if (dataBuf.length >= STANDARD_SLICE_END) {
     dataBuf.fill(0, STANDARD_SLICE_START, STANDARD_SLICE_END);
   }
-  const dataGzB64 = gzipSync(dataBuf, { level: 6 }).toString('base64');
+  const dataGzB64 = portableGzip(dataBuf, { level: 6 }).toString('base64');
 
   const embedScript = '<script>\nwindow.__GOMOKU_MASTER_EMBED__ = ' +
     JSON.stringify({ workerJs, js: rapfiJs, wasmGzB64, dataGzB64 }) + ';\n</script>';
