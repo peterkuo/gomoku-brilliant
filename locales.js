@@ -228,7 +228,8 @@ const messages = {
     "ghost4": "4 plies",
     "sparringAlertLabel": "Sparring !! alert & progressive hints",
     "sparringHintZone": "Hint: look inside the highlighted 5×5 zone.",
-    "sparringHintExact": "Brilliant point: {coord}"
+    "sparringHintExact": "Brilliant point: {coord}",
+    "feedback": "Report issue / suggestion / wish"
   },
   "zh-TW": {
     "name": "繁體中文",
@@ -457,7 +458,8 @@ const messages = {
     "ghost4": "4 步",
     "sparringAlertLabel": "陪練 !! 提醒與分級提示（預設關閉）",
     "sparringHintZone": "提示：妙手位於標示的 5×5 區域內。",
-    "sparringHintExact": "妙手落點：{coord}"
+    "sparringHintExact": "妙手落點：{coord}",
+    "feedback": "回報問題／建議／敲碗"
   },
   "zh-CN": {
     "name": "简体中文",
@@ -686,7 +688,8 @@ const messages = {
     "ghost4": "4 步",
     "sparringAlertLabel": "陪练 !! 提醒与分级提示（默认关闭）",
     "sparringHintZone": "提示：妙手位于标示的 5×5 区域内。",
-    "sparringHintExact": "妙手落点：{coord}"
+    "sparringHintExact": "妙手落点：{coord}",
+    "feedback": "反馈问题／建议／许愿"
   },
   "ja": {
     "name": "日本語",
@@ -915,7 +918,8 @@ const messages = {
     "ghost4": "4手",
     "sparringAlertLabel": "スパーリング !! 通知・段階ヒント",
     "sparringHintZone": "ヒント：ハイライト区域に注目。",
-    "sparringHintExact": "妙手ポイント：{coord}"
+    "sparringHintExact": "妙手ポイント：{coord}",
+    "feedback": "不具合報告・ご提案・リクエスト"
   },
   "ko": {
     "name": "한국어",
@@ -1144,7 +1148,8 @@ const messages = {
     "ghost4": "4수",
     "sparringAlertLabel": "스파링 !! 알림 및 단계 힌트",
     "sparringHintZone": "힌트: 강조된 5×5 구역을 살펴보세요.",
-    "sparringHintExact": "묘수 위치: {coord}"
+    "sparringHintExact": "묘수 위치: {coord}",
+    "feedback": "문제 신고 / 제안 / 새 앱 요청"
   },
   "es": {
     "name": "Español",
@@ -1373,7 +1378,8 @@ const messages = {
     "ghost4": "4 plies",
     "sparringAlertLabel": "Sparring !! alert & progressive hints",
     "sparringHintZone": "Hint: look inside the highlighted 5×5 zone.",
-    "sparringHintExact": "Brilliant point: {coord}"
+    "sparringHintExact": "Brilliant point: {coord}",
+    "feedback": "Reportar problema / sugerencia / idea"
   },
   "pt": {
     "name": "Português",
@@ -1602,7 +1608,8 @@ const messages = {
     "ghost4": "4 plies",
     "sparringAlertLabel": "Sparring !! alert & progressive hints",
     "sparringHintZone": "Hint: look inside the highlighted 5×5 zone.",
-    "sparringHintExact": "Brilliant point: {coord}"
+    "sparringHintExact": "Brilliant point: {coord}",
+    "feedback": "Relatar problema / sugestão / ideia"
   },
   "fr": {
     "name": "Français",
@@ -1831,7 +1838,8 @@ const messages = {
     "ghost4": "4 plies",
     "sparringAlertLabel": "Sparring !! alert & progressive hints",
     "sparringHintZone": "Hint: look inside the highlighted 5×5 zone.",
-    "sparringHintExact": "Brilliant point: {coord}"
+    "sparringHintExact": "Brilliant point: {coord}",
+    "feedback": "Signaler un bug / suggestion / idée"
   },
   "de": {
     "name": "Deutsch",
@@ -2060,7 +2068,8 @@ const messages = {
     "ghost4": "4 plies",
     "sparringAlertLabel": "Sparring !! alert & progressive hints",
     "sparringHintZone": "Hint: look inside the highlighted 5×5 zone.",
-    "sparringHintExact": "Brilliant point: {coord}"
+    "sparringHintExact": "Brilliant point: {coord}",
+    "feedback": "Problem melden / Vorschlag / Wunsch"
   },
   "it": {
     "name": "Italiano",
@@ -2289,7 +2298,8 @@ const messages = {
     "ghost4": "4 plies",
     "sparringAlertLabel": "Sparring !! alert & progressive hints",
     "sparringHintZone": "Hint: look inside the highlighted 5×5 zone.",
-    "sparringHintExact": "Brilliant point: {coord}"
+    "sparringHintExact": "Brilliant point: {coord}",
+    "feedback": "Segnala problema / suggerimento / idea"
   },
   "ru": {
     "name": "Русский",
@@ -2518,7 +2528,8 @@ const messages = {
     "ghost4": "4 plies",
     "sparringAlertLabel": "Sparring !! alert & progressive hints",
     "sparringHintZone": "Hint: look inside the highlighted 5×5 zone.",
-    "sparringHintExact": "Brilliant point: {coord}"
+    "sparringHintExact": "Brilliant point: {coord}",
+    "feedback": "Сообщить о проблеме / идея / пожелание"
   },
   "tr": {
     "name": "Türkçe",
@@ -2747,7 +2758,8 @@ const messages = {
     "ghost4": "4 plies",
     "sparringAlertLabel": "Sparring !! alert & progressive hints",
     "sparringHintZone": "Hint: look inside the highlighted 5×5 zone.",
-    "sparringHintExact": "Brilliant point: {coord}"
+    "sparringHintExact": "Brilliant point: {coord}",
+    "feedback": "Sorun bildir / öneri / yeni uygulama isteği"
   },
   "ar": {
     "name": "العربية",
@@ -2976,7 +2988,8 @@ const messages = {
     "ghost4": "4 plies",
     "sparringAlertLabel": "Sparring !! alert & progressive hints",
     "sparringHintZone": "Hint: look inside the highlighted 5×5 zone.",
-    "sparringHintExact": "Brilliant point: {coord}"
+    "sparringHintExact": "Brilliant point: {coord}",
+    "feedback": "الإبلاغ عن مشكلة / اقتراح / أمنية"
   },
   "hi": {
     "name": "हिन्दी",
@@ -3205,7 +3218,8 @@ const messages = {
     "ghost4": "4 plies",
     "sparringAlertLabel": "Sparring !! alert & progressive hints",
     "sparringHintZone": "Hint: look inside the highlighted 5×5 zone.",
-    "sparringHintExact": "Brilliant point: {coord}"
+    "sparringHintExact": "Brilliant point: {coord}",
+    "feedback": "समस्या रिपोर्ट / सुझाव / नए ऐप का अनुरोध"
   },
   "bn": {
     "name": "বাংলা",
@@ -3434,7 +3448,8 @@ const messages = {
     "ghost4": "4 plies",
     "sparringAlertLabel": "Sparring !! alert & progressive hints",
     "sparringHintZone": "Hint: look inside the highlighted 5×5 zone.",
-    "sparringHintExact": "Brilliant point: {coord}"
+    "sparringHintExact": "Brilliant point: {coord}",
+    "feedback": "সমস্যা জানান / পরামর্শ / নতুন অ্যাপের অনুরোধ"
   },
   "id": {
     "name": "Bahasa Indonesia",
@@ -3663,7 +3678,8 @@ const messages = {
     "ghost4": "4 plies",
     "sparringAlertLabel": "Sparring !! alert & progressive hints",
     "sparringHintZone": "Hint: look inside the highlighted 5×5 zone.",
-    "sparringHintExact": "Brilliant point: {coord}"
+    "sparringHintExact": "Brilliant point: {coord}",
+    "feedback": "Laporkan masalah / saran / ide aplikasi"
   },
   "vi": {
     "name": "Tiếng Việt",
@@ -3892,7 +3908,8 @@ const messages = {
     "ghost4": "4 plies",
     "sparringAlertLabel": "Sparring !! alert & progressive hints",
     "sparringHintZone": "Hint: look inside the highlighted 5×5 zone.",
-    "sparringHintExact": "Brilliant point: {coord}"
+    "sparringHintExact": "Brilliant point: {coord}",
+    "feedback": "Báo lỗi / góp ý / đề xuất ứng dụng"
   },
   "th": {
     "name": "ไทย",
@@ -4121,7 +4138,8 @@ const messages = {
     "ghost4": "4 plies",
     "sparringAlertLabel": "Sparring !! alert & progressive hints",
     "sparringHintZone": "Hint: look inside the highlighted 5×5 zone.",
-    "sparringHintExact": "Brilliant point: {coord}"
+    "sparringHintExact": "Brilliant point: {coord}",
+    "feedback": "แจ้งปัญหา / ข้อเสนอแนะ / ขอแอปใหม่"
   }
 };
 
